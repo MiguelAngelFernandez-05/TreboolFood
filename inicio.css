@@ -1,0 +1,578 @@
+/* general*/
+
+* {
+
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.permanent-marker-regular {
+
+    font-family: "Permanent Marker", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+
+    background-color: #050505;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("img/fondo.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center top;
+    background-attachment: fixed;
+}
+
+/* cabecera y el navbar */
+header {
+
+    height: 80px;
+    width: 100%;
+    background-color: #050505;
+    border-bottom: 1px solid #222222;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    z-index: 5;
+}
+
+nav {
+
+    width: 90%;
+    height: 80px;
+    margin: 0 auto;
+}
+
+/* el logo de la navbar */
+nav > a {
+    
+    display: inline-block;
+    vertical-align: middle;
+    width: 180px;
+    height: 70px;
+}
+
+nav > a img {
+
+    width: 170px;
+    height: auto;
+    margin-top: 12px;
+}
+
+/* el menu de la navbar */
+nav ul {
+
+    display: inline-block;
+    list-style: none;
+    margin-left: 30px;
+    vertical-align: top;
+    height: 80px;
+}
+
+nav li {
+
+    display: inline;
+}
+
+nav li a {
+
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 31px 12px;
+}
+
+nav li a:hover {
+
+    color: #98ff16;
+    border-bottom: 3px solid #98ff16;
+}
+
+/* los iconos  */
+.iconos {
+
+    float: right;
+    padding-top: 25px;
+}
+
+.iconos a {
+
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    margin-left: 10px;
+}
+
+.iconos a:hover {
+
+    color: #98ff16;
+}
+
+/*el main*/
+main {
+
+    padding-top: 80px;
+}
+
+/* portada */
+.portada {
+    
+    position: relative;
+    text-align: center;
+}
+
+/* el banner, amos la imagen de la portada */
+.portada img {
+
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+/* esto es las categorias */
+.categorias {
+
+    width: 90%;
+    height: 110px;
+    margin: -5px auto 0px auto;
+    padding: 18px 15px;
+    background-color: rgba(0, 0, 0, 0.90);
+    border: 1px solid #252525;
+    border-radius: 18px;
+    position: relative;
+}
+
+.categorias ul {
+
+    list-style: none;
+    text-align: center;
+}
+
+.categorias li {
+
+    display: inline-block;
+    width: 13%;
+    vertical-align: top;
+}
+
+/* los enlaces de las categorias */
+.categorias a {
+
+    display: block;
+    color: white;
+    text-decoration: none;
+    font-family: "Permanent Marker", cursive;
+    font-size: 13px;
+    font-weight: normal;
+    line-height: 45px;
+    text-align: center;
+    padding: 5px 5px;
+    border: 1px solid #333333;
+    border-radius: 10px;
+    background-color: #090909;
+    position: relative;
+}
+
+.categorias a:hover {
+
+    color: #98ff16;
+    border-color: #98ff16;
+    background-color: #111111;
+}
+
+/* los productos*/
+
+.productos {
+    width: 86%;
+    margin: 30px auto 70px auto;
+}
+
+.productos h2 {
+
+    color: white;
+    font-family: "Permanent Marker", cursive;
+    font-size: 30px;
+    font-weight: normal;
+    margin-bottom: 18px;
+    text-shadow: 2px 2px 2px black;
+}
+
+.productos h2:after {
+
+    display: inline-block;
+    width: 55px;
+    height: 7px;
+    background-color: #98ff16;
+    margin-left: 10px;
+    transform: rotate(-8deg);
+}
+
+/* contenedor general de los productos mas pedidos */
+.contenedor_general_productos {
+
+    width: 100%;
+    text-align: left;
+}
+
+/* las cards de los comidas */
+article {
+
+    display: inline-block;
+    vertical-align: top;
+    width: 18%;
+    height: 270px;
+    margin-right: 1.3%;
+    margin-bottom: 20px;
+    background-color: rgba(5, 5, 5, 0.95);
+    border: 1px solid #3a3a3a;
+    border-radius: 15px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.5);
+}
+
+article:hover {
+
+    border: 1px solid #98ff16;
+    box-shadow: 0px 5px 20px rgba(152, 255, 22, 0.20);
+}
+
+/* imagen el producto */
+
+.imagen_producto {
+
+    width: 100%;
+    height: 125px;
+    overflow: hidden;
+}
+
+article img {
+
+    width: 100%;
+    height: 125px;
+    object-fit: cover;
+    display: block;
+}
+
+.informacion_producto {
+
+    padding: 12px 14px;
+}
+
+/* nombre */
+article h3 {
+
+    font-size: 15px;
+    margin: 0px 0px 7px 0px;
+    color: white;
+    font-weight: bold;
+}
+
+/* descripcion del lproducto */
+article p {
+
+    color: #bdbdbd;
+    font-size: 11px;
+    line-height: 1.5;
+    margin: 0px;
+    height: 48px;
+}
+
+/* precio */
+article strong {
+
+    display: inline-block;
+    margin-top: 10px;
+    color: #98ff16;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* boton de añadir a la carta */
+.boton {
+
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    width: 32px;
+    height: 32px;
+    background-color: #98ff16;
+    color: black;
+    text-decoration: none;
+    text-align: center;
+    line-height: 32px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 50%;
+}
+
+.boton:hover {
+
+    background-color: white;
+    color: black;
+}
+
+/* footer*/
+footer {
+
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.94);
+    border-top: 1px solid #333333;
+    margin-top: 20px;
+}
+
+.footer_general {
+
+    width: 86%;
+    margin: 0 auto;
+    padding: 45px 0px 35px 0px;
+    text-align: center;
+}
+
+/* esto es el logo del footer */
+.logo_footer {
+
+    width: 300px;
+    height: auto;
+}
+
+
+/* enlaces de las redes */
+.redes {
+
+    margin-top: 15px;
+}
+
+.redes a {
+
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    margin: 0px 4px;
+    color: white;
+    background-color: #151515;
+    border: 1px solid #333333;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
+.redes a:hover {
+
+    color: black;
+    background-color: #98ff16;
+    border-color: #98ff16;
+}
+
+/* esto es pa la parte de abajo del footer */
+.footer_parte_abajo {
+
+    width: 86%;
+    margin: 0 auto;
+    padding: 18px 0px;
+    border-top: 1px solid #252525;
+    text-align: center;
+}
+
+.footer_parte_abajo p {
+
+    display: inline-block;
+    width: 100%;
+    color: #666666;
+    font-size: 10px;
+}
+
+.footer_parte_abajo p:last-child {
+
+    text-align: right;
+}
+
+/* los medias para el movil*/
+@media (max-width: 700px) {
+
+    /* cabecera */
+    header {
+
+        height: 65px;
+    }
+
+    nav {
+
+        width: 100%;
+        height: 65px;
+        text-align: center;
+    }
+
+    /* quito el logo porque me queda raro */
+    nav > a {
+
+        display: none;
+    }
+
+    /* el menu */
+    nav ul {
+
+        display: inline-block;
+        height: 65px;
+        margin-left: 0px;
+        text-align: center;
+    }
+
+    nav li {
+
+        display: inline;
+    }
+
+    nav li a {
+
+        font-size: 11px;
+        padding: 25px 10px;
+    }
+
+    /* quito los iconos */
+    .iconos {
+
+        display: none;
+    }
+
+    main {
+
+        padding-top: 65px;
+    }
+
+    /* quito la imagen grande ya que no me gusta como quedaba */
+    .portada {
+
+        display: none;
+    }
+
+
+    /* quito las categoria */
+    .categorias {
+        display: none;
+    }
+
+    /* productos */
+    .productos {
+
+        width: 94%;
+        margin: 30px auto 50px auto;
+    }
+
+    .productos h2 {
+
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+
+    .contenedor_general_productos {
+
+        width: 100%;
+        text-align: center;
+    }
+
+    /* las card */
+    article {
+
+        width: 46%;
+        height: 245px;
+        margin-right: 1%;
+        margin-left: 1%;
+        margin-bottom: 15px;
+    }
+
+    .imagen_producto {
+
+        height: 105px;
+    }
+
+    article img {
+
+        height: 105px;
+    }
+
+    .informacion_producto {
+
+        padding: 9px 10px;
+    }
+
+    article h3 {
+
+        font-size: 11px;
+        margin-bottom: 5px;
+    }
+
+    article p {
+
+        font-size: 9px;
+        height: 45px;
+    }
+
+    article strong {
+
+        font-size: 14px;
+        margin-top: 8px;
+    }
+
+    .boton {
+
+        width: 27px;
+        height: 27px;
+        line-height: 27px;
+        right: 9px;
+        bottom: 9px;
+    }
+
+    /* footer */
+    footer {
+
+        margin-top: 20px;
+    }
+
+    .footer_general {
+
+        width: 90%;
+        padding: 30px 0px 25px 0px;
+    }
+
+    .logo_footer {
+
+        width: 220px;
+    }
+
+    .redes {
+
+        margin-top: 12px;
+    }
+
+    .redes a {
+
+        width: 32px;
+        height: 32px;
+        line-height: 32px;
+        margin: 0px 3px;
+    }
+
+    .footer_parte_abajo {
+
+        width: 90%;
+        padding: 15px 0px;
+    }
+
+    .footer_parte_abajo p {
+
+        font-size: 9px;
+        text-align: center;
+    }
+
+    .footer_parte_abajo p:last-child {
+
+        text-align: center;
+    }
+
+}

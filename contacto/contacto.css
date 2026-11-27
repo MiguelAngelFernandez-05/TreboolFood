@@ -1,0 +1,578 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.permanent-marker-regular {
+    font-family: "Permanent Marker", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+
+    background-color: #050505;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("../img/fondo.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center top;
+    background-attachment: fixed;
+}
+
+header {
+
+    height: 80px;
+    width: 100%;
+    background-color: #050505;
+    border-bottom: 1px solid #222222;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    z-index: 5;
+}
+
+nav {
+
+    width: 90%;
+    height: 80px;
+    margin: 0 auto;
+}
+
+nav > a {
+
+    display: inline-block;
+    vertical-align: middle;
+    width: 180px;
+    height: 70px;
+}
+
+nav > a img {
+
+    width: 170px;
+    height: auto;
+    margin-top: 12px;
+}
+
+nav ul {
+
+    display: inline-block;
+    list-style: none;
+    margin-left: 30px;
+    vertical-align: top;
+    height: 80px;
+}
+
+nav li {
+    
+    display: inline;
+}
+
+nav li a {
+
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 31px 12px;
+}
+
+nav li a:hover {
+
+    color: #98ff16;
+    border-bottom: 3px solid #98ff16;
+}
+
+.iconos {
+
+    float: right;
+    padding-top: 25px;
+}
+
+.iconos a {
+
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    margin-left: 10px;
+}
+
+.iconos a:hover {
+
+    color: #98ff16;
+}
+
+main {
+
+    padding-top: 80px;
+}
+
+.titulo_contacto {
+
+    width: 86%;
+    margin: 0 auto;
+    padding: 60px 0px 35px 0px;
+    text-align: center;
+}
+
+.titulo_contacto h1 {
+
+    font-family: "Permanent Marker", cursive;
+    font-size: 42px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.titulo_contacto h1:after {
+
+    /*esto es pa la linea de debajo verde*/
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: #98ff16;
+    margin: 10px auto;
+}
+
+.titulo_contacto p {
+
+    color: #999999;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.contacto {
+
+    width: 86%;
+    margin: 10px auto 60px auto;
+    text-align: center;
+}
+
+.informacion, .formulario {
+
+    display: inline-block;
+    vertical-align: top;
+    width: 47%;
+    min-height: 500px;
+    margin: 0px 1%;
+    padding: 35px;
+    background-color: rgba(5, 5, 5, 0.93);
+    border: 1px solid #333333;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.informacion h2, .formulario h2 {
+
+    font-family: "Permanent Marker", cursive;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.informacion h2:after, .formulario h2:after {
+
+    content: "";
+    display: block;
+    width: 55px;
+    height: 3px;
+    background-color: #98ff16;
+    margin-top: 8px;
+}
+
+.texto {
+
+    color: #aaaaaa;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.dato {
+
+    width: 100%;
+    margin-top: 22px;
+    padding: 10px 0px;
+    border-bottom: 1px solid #252525;
+}
+
+.dato > i {
+
+    display: inline-block;
+    width: 40px;
+    color: #98ff16;
+    font-size: 20px;
+    vertical-align: top;
+    padding-top: 3px;
+}
+
+.dato div {
+
+    display: inline-block;
+    vertical-align: top;
+}
+
+.dato h3 {
+
+    font-size: 11px;
+    color: white;
+    margin-bottom: 4px;
+}
+
+.dato p {
+
+    color: #999999;
+    font-size: 11px;
+    margin-bottom: 2px;
+}
+
+.formulario > p {
+
+    color: #999999;
+    font-size: 10px;
+    margin-bottom: 25px;
+}
+
+form {
+
+    width: 100%;
+}
+
+form label {
+
+    display: block;
+    color: #98ff16;
+    font-size: 10px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    margin-top: 15px;
+}
+
+form input, form textarea {
+
+    width: 100%;
+    padding: 11px;
+    margin-bottom: 5px;
+    background-color: #101010;
+    border: 1px solid #333333;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    box-sizing: border-box;
+    border-radius: 5px;
+}
+
+form input:focus, form textarea:focus {
+
+    border-color: #98ff16;
+    outline: none;
+}
+
+form input::placeholder, form textarea::placeholder {
+
+    color: #666666;
+}
+
+form textarea {
+
+    resize: none;
+}
+
+form button {
+
+    display: block;
+    background-color: #98ff16;
+    color: black;
+    border: none;
+    padding: 12px 25px;
+    margin-top: 15px;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+form button:hover {
+
+    background-color: white;
+    color: black;
+}
+
+.frase_contacto {
+
+    width: 86%;
+    margin: 0px auto 60px auto;
+    padding: 35px;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.90);
+    border: 1px solid #292929;
+    border-radius: 15px;
+}
+
+.frase_contacto h2 {
+
+    font-family: "Permanent Marker", cursive;
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.frase_contacto p {
+
+    color: #999999;
+    font-size: 11px;
+    margin-bottom: 20px;
+}
+
+.frase_contacto a {
+
+    display: inline-block;
+    padding: 11px 22px;
+    background-color: #98ff16;
+    color: black;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.frase_contacto a:hover {
+
+    background-color: white;
+}
+
+footer {
+
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.94);
+    border-top: 1px solid #333333;
+    margin-top: 20px;
+}
+
+.footer_general {
+
+    width: 86%;
+    margin: 0 auto;
+    padding: 45px 0px 35px 0px;
+    text-align: center;
+}
+
+.logo_footer {
+    
+    width: 300px;
+    height: auto;
+}
+
+.redes {
+
+    margin-top: 15px;
+}
+
+.redes a {
+
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    margin: 0px 4px;
+    color: white;
+    background-color: #151515;
+    border: 1px solid #333333;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
+.redes a:hover {
+
+    color: black;
+    background-color: #98ff16;
+    border-color: #98ff16;
+}
+
+.footer_parte_abajo {
+
+    width: 86%;
+    margin: 0 auto;
+    padding: 18px 0px;
+    border-top: 1px solid #252525;
+    text-align: center;
+}
+
+.footer_parte_abajo p {
+
+    display: inline-block;
+    width: 100%;
+    color: #666666;
+    font-size: 10px;
+}
+
+@media (max-width: 700px) {
+
+    header {
+        height: 65px;
+    }
+
+    nav {
+
+        width: 100%;
+        height: 65px;
+        text-align: center;
+    }
+
+    nav > a {
+
+        display: none;
+    }
+
+    nav ul {
+
+        display: inline-block;
+        height: 65px;
+        margin-left: 0px;
+        text-align: center;
+    }
+
+    nav li {
+
+        display: inline;
+    }
+
+    nav li a {
+
+        font-size: 11px;
+        padding: 25px 10px;
+    }
+
+    .iconos {
+
+        display: none;
+    }
+
+    main {
+
+        padding-top: 65px;
+    }
+
+    .titulo_contacto {
+
+        width: 94%;
+        padding: 40px 0px 25px 0px;
+    }
+
+    .titulo_contacto h1 {
+
+        font-size: 30px;
+    }
+
+    .titulo_contacto p {
+
+        font-size: 9px;
+    }
+
+    .contacto {
+
+        width: 94%;
+        margin-bottom: 35px;
+    }
+
+
+    .informacion, .formulario {
+
+        display: block;
+        width: 100%;
+        min-height: auto;
+        margin: 0px 0px 20px 0px;
+        padding: 25px 20px;
+    }
+
+    .informacion h2, .formulario h2 {
+
+        font-size: 23px;
+    }
+
+    .texto {
+
+        font-size: 10px;
+    }
+
+    .dato {
+
+        margin-top: 17px;
+    }
+
+    .dato > i {
+
+        width: 35px;
+        font-size: 17px;
+    }
+
+    .dato h3 {
+
+        font-size: 10px;
+    }
+
+    .dato p {
+
+        font-size: 10px;
+    }
+
+    form input, form textarea {
+
+        font-size: 10px;
+        padding: 10px;
+    }
+
+    .frase_contacto {
+
+        width: 94%;
+        margin-bottom: 40px;
+        padding: 25px 15px;
+    }
+
+    .frase_contacto h2 {
+
+        font-size: 23px;
+    }
+
+    .frase_contacto p {
+
+        font-size: 9px;
+    }
+
+    .footer_general {
+
+        width: 90%;
+        padding: 30px 0px 25px 0px;
+    }
+
+    .logo_footer {
+
+        width: 220px;
+    }
+
+    .redes {
+
+        margin-top: 12px;
+    }
+
+    .redes a {
+
+        width: 32px;
+        height: 32px;
+        line-height: 32px;
+        margin: 0px 3px;
+    }
+
+    .footer_parte_abajo {
+
+        width: 90%;
+        padding: 15px 0px;
+    }
+
+    .footer_parte_abajo p {
+
+        font-size: 9px;
+        text-align: center;
+    }
+}
